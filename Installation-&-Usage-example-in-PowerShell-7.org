@@ -1,4 +1,4 @@
-(This instruction is written by @theuserbl)
+(This instruction is written by [[https://github.com/theuserbl][theuserbl]])
 
 Download the sources from github.
 
